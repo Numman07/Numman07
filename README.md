@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=MD.%20NUMMAN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=CSE%20Undergrad%20%40%20AIUB%20%7C%20Backend%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="MD. NUMMAN Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=MD.%20NUMMAN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=CSE%20Undergrad%20%40%20AIUB%20%7C%20Backend%20and%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="MD. NUMMAN Header" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/Numman07">
