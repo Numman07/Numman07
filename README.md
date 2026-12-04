@@ -44,9 +44,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nestjs,php,cs,java,cpp,r,py,html,css,js,mysql,postgres,docker,githubactions,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,nestjs,php,cs,java,cpp,r,py,html,css,js,mysql,postgres,docker,githubactions,git&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,nestjs,php,cs,java,cpp,r,py,html,css,js,mysql,postgres,docker,githubactions,git&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cphp%2Ccs%2Cjava%2Ccpp%2Cr%2Cpy%2Chtml%2Ccss%2Cjs%2Cmysql%2Cpostgres%2Cdocker%2Cgithubactions%2Cgit&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cphp%2Ccs%2Cjava%2Ccpp%2Cr%2Cpy%2Chtml%2Ccss%2Cjs%2Cmysql%2Cpostgres%2Cdocker%2Cgithubactions%2Cgit&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,nestjs,php,cs,java,cpp,r,py,html,css,js,mysql,postgres,docker,githubactions,git&perline=8&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
 
