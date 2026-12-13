@@ -27,7 +27,7 @@
 
 > [!NOTE]
 > **CSE Undergraduate at American International University-Bangladesh (AIUB)** — Dhaka, Bangladesh.
-> Focused on building practical backend services, privacy-first automation bots, full-stack web platforms, and academic software & data science projects.
+> Focused on building practical backend services, privacy-first automation bots, full-stack web platforms, and academic software & data science & data mining projects.
 
 ### 🧑‍💻 About Me
 
