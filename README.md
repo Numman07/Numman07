@@ -18,9 +18,7 @@
   <a href="https://t.me/file_solution_bot">
     <img src="https://img.shields.io/badge/Live%20Bot-%40file__solution__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
   </a>
-  <a href="https://github.com/Numman07?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Pro-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pro" />
-  </a>
+
 </p>
 
 </div>
