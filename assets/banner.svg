@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="MD. NUMMAN — Full-Stack Developer, AI, ML and Data Science">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0b1e3a"/>
+      <stop offset="1" stop-color="#1b1040"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.55" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#f778ba"/>
+      <animate attributeName="x1" values="0;0.35;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.35;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#58a6ff" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <circle cx="1010" cy="30" r="260" fill="url(#glow)"/>
+  <circle cx="90" cy="330" r="220" fill="url(#glow)" opacity="0.6"/>
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)"/>
+
+  <text x="64" y="92" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" letter-spacing="6" fill="#8b949e">HELLO, I AM</text>
+  <text x="60" y="162" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="#ffffff">MD. NUMMAN</text>
+  <rect x="64" y="182" width="118" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="224" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#c9d1d9">Full-Stack Developer · AI, ML &amp; Data Science</text>
+  <text x="64" y="260" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8b949e">CSE Undergraduate @ AIUB · Dhaka, Bangladesh</text>
+
+  <g font-family="'Consolas','SF Mono',monospace" font-size="15">
+    <rect x="64" y="280" width="118" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="123" y="299" text-anchor="middle" fill="#58a6ff">NestJS</text>
+    <rect x="194" y="280" width="132" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="260" y="299" text-anchor="middle" fill="#a371f7">TypeScript</text>
+    <rect x="338" y="280" width="110" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="393" y="299" text-anchor="middle" fill="#f778ba">Python</text>
+    <rect x="458" y="280" width="152" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="534" y="299" text-anchor="middle" fill="#3fb950">Data Science</text>
+  </g>
+
+  <g>
+    <rect x="770" y="58" width="366" height="204" rx="14" fill="#0d1117" fill-opacity="0.82" stroke="#30363d"/>
+    <circle cx="798" cy="84" r="7" fill="#f85149"/>
+    <circle cx="824" cy="84" r="7" fill="#d29922"/>
+    <circle cx="850" cy="84" r="7" fill="#3fb950"/>
+    <text x="876" y="90" font-family="'Consolas','SF Mono',monospace" font-size="14" fill="#8b949e">numman@github: ~</text>
+    <line x1="770" y1="104" x2="1136" y2="104" stroke="#21262d"/>
+    <g font-family="'Consolas','SF Mono',monospace" font-size="16.5">
+      <text x="796" y="140" fill="#3fb950">$ <tspan fill="#c9d1d9">whoami</tspan></text>
+      <text x="796" y="168" fill="#58a6ff">full-stack dev + AI/ML learner</text>
+      <text x="796" y="204" fill="#3fb950">$ <tspan fill="#c9d1d9">focus --now</tspan></text>
+      <text x="796" y="232" fill="#a371f7">APIs · ML · data science</text>
+    </g>
+    <rect x="796" y="240" width="10" height="18" fill="#58a6ff">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
