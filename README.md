@@ -78,40 +78,40 @@ CSE undergraduate at **American International University-Bangladesh (AIUB)** who
 - **Backend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,php,py,java,cs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,php,py,java,cs&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs%2Cnodejs%2Cphp%2Cpy%2Cjava%2Ccs&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs%2Cnodejs%2Cphp%2Cpy%2Cjava%2Ccs&theme=light" />
   <img src="https://skillicons.dev/icons?i=nestjs,nodejs,php,py,java,cs&theme=dark" alt="Backend" />
 </picture>
 
 - **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cvite%2Ctailwind%2Chtml%2Ccss&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cvite%2Ctailwind%2Chtml%2Ccss&theme=light" />
   <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=dark" alt="Frontend" />
 </picture>
 
 - **Database**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,prisma,sqlite&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,prisma,sqlite&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cprisma%2Csqlite&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cprisma%2Csqlite&theme=light" />
   <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,sqlite&theme=dark" alt="Database" />
 </picture>
 
 - **Desktop & Graphics**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,java,cpp&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,java,cpp&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cjava%2Ccpp&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cjava%2Ccpp&theme=light" />
   <img src="https://skillicons.dev/icons?i=cs,java,cpp&theme=dark" alt="Desktop & Graphics" />
 </picture>
 
 - **AI & Data Science**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,r&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,r&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cr&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cr&theme=light" />
   <img src="https://skillicons.dev/icons?i=py,r&theme=dark" alt="AI and Data Science" />
 </picture>
 
@@ -125,8 +125,8 @@ CSE undergraduate at **American International University-Bangladesh (AIUB)** who
 - **Tools**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Cgithubactions%2Cpostman&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Cgithubactions%2Cpostman&theme=light" />
   <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman&theme=dark" alt="Tools" />
 </picture>
 
