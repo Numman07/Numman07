@@ -175,13 +175,6 @@ CSE undergraduate at **American International University-Bangladesh (AIUB)** who
   <img src="https://streak-stats.demolab.com?user=Numman07&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </picture>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Numman07&bg_color=0d1117&color=58a6ff&line=a371f7&point=f778ba&area=true&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Numman07&bg_color=ffffff&color=1f6feb&line=8250df&point=bf3989&area=true&hide_border=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Numman07&bg_color=0d1117&color=58a6ff&line=a371f7&point=f778ba&area=true&hide_border=true" alt="Contribution activity graph" width="92%" />
-</picture>
 
 </div>
 
